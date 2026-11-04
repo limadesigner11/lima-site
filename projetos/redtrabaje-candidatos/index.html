@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -140,6 +141,19 @@ button{font-family:inherit}
   .proj{grid-template-columns:minmax(0,1fr) !important;width:min(714px,calc(100vw - 48px)) !important}
   .foot3{grid-template-columns:minmax(0,1fr) !important}
   .foot-menu{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+
+/* ===== Ajustes responsivos: cards de projeto (tablet e celular) ===== */
+@media (max-width:1000px){
+  .card h3{font-size:22px !important;line-height:1.25 !important}
+  .card>div:first-child{top:20px !important;left:20px !important;right:20px !important}
+  .card>div:first-child span{font-size:13px !important;padding:5px 12px !important}
+  .card>div:nth-last-child(2){height:58% !important;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.8)) !important}
+  .card>div:last-child{left:20px !important;right:20px !important;bottom:20px !important;gap:12px !important}
+  .card .arrow{width:36px !important;height:36px !important}
+}
+@media (max-width:640px){
+  .card h3{font-size:20px !important}
 }
 </style>
 </helmet>

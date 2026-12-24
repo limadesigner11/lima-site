@@ -301,20 +301,46 @@ export const projects: Project[] = [
     name: 'Netuno',
     client: 'Netuno',
     categories: ['website', 'branding'],
-    summary: { pt: 'Sites feitos por designers e desenvolvedores em um só lugar.', en: 'Websites built by designers and developers, all in one place.' },
+    summary: { pt: 'Sites, sistemas e IA que fazem negócios crescerem.', en: 'Websites, systems and AI that help businesses grow.' },
     industry: { pt: 'Tecnologia · Agência', en: 'Technology · Studio' },
-    period: { pt: '2024', en: '2024' },
+    period: { pt: '2026', en: '2026' },
     sections: [
       {
         title: { pt: 'Sobre a Netuno', en: 'About Netuno' },
         paragraphs: {
           pt: [
-            'A Netuno reúne designers e desenvolvedores em um único lugar para criar sites modernos, responsivos e otimizados para SEO, plataformas sob medida e manutenção completa.',
-            'O projeto envolveu a marca e o site institucional, com uma linguagem visual espacial que traduz o “poder estelar” da equipe e deixa claro o que a empresa entrega.',
+            'A Netuno é um estúdio de design e tecnologia de Curitiba que cria sites, lojas virtuais, sistemas e soluções com IA para negócios que querem crescer.',
+            'O projeto é o novo site institucional do estúdio: direção visual, UI/UX, design system e desenvolvimento, feitos por um time de três sócios. Eu cuidei do UI/UX.',
           ],
           en: [
-            'Netuno brings designers and developers together to build modern, responsive, SEO-ready websites, tailor-made platforms and full maintenance.',
-            'The project covered the brand and the company website, with a space-inspired visual language that expresses the team’s “stellar power” and makes clear what the company delivers.',
+            'Netuno is a design and technology studio from Curitiba, Brazil, that builds websites, online stores, systems and AI solutions for businesses that want to grow.',
+            'The project is the studio’s new website: visual direction, UI/UX, design system and development, made by a team of three partners. I was in charge of UI/UX.',
+          ],
+        },
+      },
+      {
+        title: { pt: 'Desafios', en: 'Challenges' },
+        paragraphs: {
+          pt: [
+            'Quem faz site para os outros precisava de um site à altura do próprio trabalho. O antigo listava o que a gente fazia; o novo precisava mostrar o que o cliente ganha.',
+            'Por isso, o negócio do cliente foi para o centro da conversa, e a linguagem visual ficou mais neutra: o fundo claro deixa os projetos aparecerem e o azul da marca fica reservado para o que pede ação.',
+          ],
+          en: [
+            'A team that builds websites for others needed one that lived up to its own work. The old site listed what we did; the new one had to show what the client gains.',
+            'So the client’s business moved to the center of the conversation, and the visual language became more neutral: the light background lets the projects stand out, and the brand blue is reserved for whatever calls for action.',
+          ],
+        },
+      },
+      {
+        title: { pt: 'Resultado', en: 'Outcome' },
+        paragraphs: {
+          pt: [
+            'A home abre com um campo em que a pessoa escreve o que precisa. O Astronauta, assistente do site, tira dúvidas sobre serviços, prazos e valores e leva para a página certa ou para o WhatsApp.',
+            'Os projetos ganharam páginas próprias, com o desafio, o processo e o que foi entregue. A página Sobre apresenta os três sócios antes de qualquer lista de serviços, e um kit de interface mantém ícones, botões e cartões iguais em todas as páginas.',
+          ],
+          en: [
+            'The home page opens with a field where people type what they need. Astronauta, the site’s assistant, answers questions about services, timelines and pricing, then takes them to the right page or to WhatsApp.',
+            'Projects now have their own pages, covering the challenge, the process and what was delivered. The About page introduces the three partners before any list of services, and a UI kit keeps icons, buttons and cards the same on every page.',
           ],
         },
       },
